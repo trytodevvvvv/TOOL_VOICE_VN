@@ -1,0 +1,11 @@
+{
+  "hf_token": "",
+  "default_steps": 30,
+  "cross_lingual_steps": 60,
+  "temperature": 0.72,
+  "top_p": 0.92,
+  "top_k": 22,
+  "repetition_penalty": 1.22,
+  "default_preset_voice": "Minh Đức",
+  "ui_theme": "dark"
+}

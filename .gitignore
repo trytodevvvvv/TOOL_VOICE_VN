@@ -1,0 +1,52 @@
+# Python & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Personal Configs, Tokens & Local Workflow State (Keep tracked *.example.json templates)
+user_data/vieneu/config.json
+user_data/vieneu/workflows.json
+user_data/omnivoice/config.json
+user_data/omnivoice/workflows.json
+.env
+*.env
+*.secret
+
+# Runtime Audio Outputs, Temp Files & Cloned Voice Profiles
+user_data/vieneu/outputs/
+user_data/vieneu/temp/
+user_data/vieneu/voices/*.pt
+user_data/vieneu/voices/*.wav
+user_data/vieneu/voices/*.mp3
+user_data/vieneu/voices/*.flac
+user_data/vieneu/voices/*.json
+user_data/omnivoice/outputs/
+user_data/omnivoice/temp/
+user_data/omnivoice/voices/*.pt
+user_data/omnivoice/voices/*.wav
+user_data/omnivoice/voices/*.mp3
+user_data/omnivoice/voices/*.flac
+user_data/omnivoice/voices/*.json
+
+# Logs
+*.log
+cloudflare.log
+cloudflare_stderr.log

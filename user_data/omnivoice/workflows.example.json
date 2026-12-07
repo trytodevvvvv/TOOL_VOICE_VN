@@ -1,0 +1,39 @@
+{
+  "workflows": [
+    {
+      "id": 1,
+      "name": "TINTUCBONGDA",
+      "voice_name": "[Preset] Minh Đức (Nam · Bắc · Tin tức · Đọc báo)",
+      "speaker_1_voice": "[Preset] Minh Đức (Nam · Bắc · Tin tức · Đọc báo)",
+      "speaker_2_voice": "[Preset] Mai Anh (Nữ · Bắc · Tin tức · Rõ nét)",
+      "multi_text": "",
+      "speaker_pause": 0.4,
+      "clone_merge": false,
+      "clone_split": true,
+      "clone_split_mode": "sentence",
+      "clone_naming": 0,
+      "srt_merge": true,
+      "srt_split": false,
+      "srt_naming": 0,
+      "multi_merge": true,
+      "multi_split": false,
+      "multi_naming": 0,
+      "studio_script": "",
+      "studio_roster": [],
+      "studio_naming": 0,
+      "studio_merge": false,
+      "studio_pause": 0.3,
+      "output_dir": "",
+      "temperature": 0.72,
+      "top_p": 0.92,
+      "top_k": 22,
+      "repetition_penalty": 1.22,
+      "use_ref_codes": true,
+      "speed": 1.05,
+      "auto_qa": true,
+      "script_queue": [],
+      "srt_queue": [],
+      "multi_queue": []
+    }
+  ]
+}
